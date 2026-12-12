@@ -1,9 +1,9 @@
 // IB Quest offline cache. Bump VERSION whenever files change.
-const VERSION = 'ibq-v2';
+const VERSION = 'ibq-v3';
 const FILES = ['./','index.html','data.js','engine.js','app.js','manifest.webmanifest',
-  'fonts/inter-400.woff2','fonts/inter-500.woff2','fonts/inter-600.woff2','fonts/inter-700.woff2',
-  'fonts/serif-600.woff2','fonts/serif-700.woff2',
-  'icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png','icons/favicon-32.png'];
+  'inter-400.woff2','inter-500.woff2','inter-600.woff2','inter-700.woff2',
+  'serif-600.woff2','serif-700.woff2',
+  'icon-192.png','icon-512.png','maskable-512.png','apple-touch-icon.png','favicon-32.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
